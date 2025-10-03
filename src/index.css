@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* خلي الجسم (body) وياخد طول الشاشة بالكامل */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* App يبقى Flex عمودي */
+#root>div {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* الـ main ياخد المساحة الفاضية */
+main.container-main {
+  flex: 1;
+}
+
+/* عشان الـ Navbar ثابت فوق، نسيب مساحة تحتها */
+.container-main {
+  flex: 1;
+  padding-top: 80px;
+  /* جربي تزودي أو تقللي الرقم حسب ارتفاع الـ Navbar */
+}
